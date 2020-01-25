@@ -12,6 +12,11 @@ Welcome to the AndroidGuidelines wiki!
     def lifecycle_version = '2.2.0-alpha03'
     implementation "androidx.lifecycle:lifecycle-extensions:$lifecycle_version"
     
+    //Glide
+    def glide_version = "4.11.0"
+    implementation "com.github.bumptech.glide:glide:$glide_version"
+    kapt "com.github.bumptech.glide:compiler:$glide_version"
+    
     // Basic Dagger 2 For Java
     def dagger2_version = "2.22"
     implementation "com.google.dagger:dagger-android:$dagger2_version"
