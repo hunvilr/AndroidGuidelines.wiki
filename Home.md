@@ -1,5 +1,17 @@
 Welcome to the AndroidGuidelines wiki!
+   // AndroidX support design (for nav drawer)
+    def material_version = "1.0.0"
+    implementation "com.google.android.material:material:$material_version"
 
+    // Retrofit
+    def retrofitVersion = "2.5.0"
+    implementation "com.squareup.retrofit2:retrofit:$retrofitVersion"
+    implementation "com.squareup.retrofit2:converter-gson:$retrofitVersion"
+
+    // ViewModel and LiveData
+    def lifecycle_version = '2.2.0-alpha03'
+    implementation "androidx.lifecycle:lifecycle-extensions:$lifecycle_version"
+    
     // Basic Dagger 2 For Java
     def dagger2_version = "2.22"
     implementation "com.google.dagger:dagger-android:$dagger2_version"
